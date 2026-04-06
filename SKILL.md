@@ -1,6 +1,6 @@
 ---
 name: read-image
-description: 用 Google AI API (gemma-3-27b-it) 讀取圖片並回傳文字描述。當需要辨識圖片中的文字、處理截圖、發票、地址、等任何視覺辨識需求時使用。Trigger: "看圖", "讀圖", "這張圖", "image", "圖片裡", "描述這張圖"
+description: "用 Google AI API (gemma-3-27b-it) 讀取圖片並回傳文字描述。當需要辨識圖片中的文字、處理截圖、發票、地址、等任何視覺辨識需求時使用。Trigger: 看圖, 讀圖, 這張圖, image, 圖片裡, 描述這張圖"
 ---
 
 # Read Image — 圖片視覺辨識
